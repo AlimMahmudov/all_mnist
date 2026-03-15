@@ -1,0 +1,35 @@
+import streamlit as st
+import requests
+from PIL import Image
+import io
+
+
+def check_cifar10():
+    st.title("CIFAR-10")
+
+    uploaded_file = st.file_uploader("Выберите изображение", type=["jpg", "jpeg", "png"])
+
+    if uploaded_file:
+        image = Image.open(uploaded_file)
+        st.image(image, width=300)
+
+        if st.button('Распознать'):
+            img_byte_arr = io.BytesIO()
+            image.save(img_byte_arr, format='PNG')
+
+            files = {'file': ('image.png', img_byte_arr.getvalue(), 'image/png')}
+
+            try:
+                res = requests.post("http://127.0.0.1:8000/cifar10/predict/", files=files)
+
+                if res.status_code == 200:
+                    data = res.json()
+                    st.success(f"Результат: {data['label']}")
+                else:
+                    st.error(f"Ошибка сервера: {res.status_code} - {res.text}")
+            except Exception as e:
+                st.error(f"Нет связи с бэкендом: {e}")
+
+
+if __name__ == "__main__":
+    check_cifar10()

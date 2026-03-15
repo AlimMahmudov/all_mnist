@@ -1,0 +1,70 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="annotated-types" />
+          <option value="asgiref" />
+          <option value="Django" />
+          <option value="django-cors-headers" />
+          <option value="django-ninja" />
+          <option value="django-phonenumber-field" />
+          <option value="django-rest-passwordreset" />
+          <option value="dnspython" />
+          <option value="email-validator" />
+          <option value="idna" />
+          <option value="phonenumbers" />
+          <option value="pillow" />
+          <option value="psycopg2" />
+          <option value="pydantic" />
+          <option value="pydantic_core" />
+          <option value="PyJWT" />
+          <option value="python-dotenv" />
+          <option value="sqlparse" />
+          <option value="typing-inspection" />
+          <option value="typing_extensions" />
+          <option value="python-multipart" />
+          <option value="altair" />
+          <option value="attrs" />
+          <option value="blinker" />
+          <option value="cachetools" />
+          <option value="certifi" />
+          <option value="charset-normalizer" />
+          <option value="gitdb" />
+          <option value="GitPython" />
+          <option value="jsonschema" />
+          <option value="jsonschema-specifications" />
+          <option value="narwhals" />
+          <option value="packaging" />
+          <option value="pandas" />
+          <option value="protobuf" />
+          <option value="pyarrow" />
+          <option value="pydeck" />
+          <option value="python-dateutil" />
+          <option value="pytz" />
+          <option value="referencing" />
+          <option value="requests" />
+          <option value="rpds-py" />
+          <option value="six" />
+          <option value="smmap" />
+          <option value="streamlit" />
+          <option value="tenacity" />
+          <option value="toml" />
+          <option value="tornado" />
+          <option value="tzdata" />
+          <option value="urllib3" />
+          <option value="watchdog" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyStubPackagesAdvertiser" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="pandas" />
+          <option value="djangorestframework" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
